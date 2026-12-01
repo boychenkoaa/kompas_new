@@ -1,0 +1,17 @@
+# Core dependencies
+numpy>=1.21.0
+matplotlib>=3.4.0
+shapely>=2.0.0
+
+# GUI dependencies
+PyOpenGL>=3.1.6
+PyOpenGL-accelerate>=3.1.6
+glfw>=2.5.0
+imgui>=2.0.0
+
+# Windows COM dependencies
+pywin32>=305
+
+# Type checking and development
+typing-extensions>=4.0.0
+mypy>=0.910

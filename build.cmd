@@ -1,0 +1,1 @@
+pyinstaller --windowed gui_main.py
